@@ -8,4 +8,4 @@ Different WebPages
 ![Screenshot (79)](https://github.com/user-attachments/assets/81e47088-2570-45ba-95bf-7c5c59791541)
 
 Login Page
-![52fa22a6-abd6-44fb-ac44-45bbb143c851](https://github.com/user-attachments/assets/5b28a91e-2d80-4285-b54b-7c9426060867)
+![Screenshot (81)](https://github.com/user-attachments/assets/ba890916-a471-4111-be6a-2291f68acd86)
